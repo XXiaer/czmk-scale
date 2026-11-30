@@ -1,0 +1,26 @@
+# 编译中间产物（由 build/build.py 生成，可随时重建）
+src/*.rel
+src/*.asm
+src/*.lst
+src/*.rst
+src/*.sym
+src/*.OBJ
+src/*.M51
+src/*.LST
+src/*.ASM
+
+# 构建输出目录：只保留烧录用 hex 和内存报告（其它都是中间产物）
+build/out/*
+!build/out/scale.hex
+!build/out/scale_parallel.hex
+!build/out/scale_i2c.mem
+!build/out/scale_parallel.mem
+
+# 临时下载目录 / 丝印放大中间图（识别硬件时用，可重新生成）
+build/_dl/
+_preview/
+
+# Python 缓存
+__pycache__/
+*.pyc
+releases/
